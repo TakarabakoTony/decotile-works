@@ -31,6 +31,7 @@ img{max-width:100%}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 @container (max-width: 600px){.g3,.g2{grid-template-columns:minmax(0,1fr)}}
+@container (max-width: 600px){.duo{flex-direction:column}}
 @container (max-width: 600px){.hero{padding-top:0 !important;gap:40px !important}.hero-img{order:-1}.hero-img img{max-width:none !important;box-shadow:none !important;margin:0 -32px;width:calc(100% + 64px) !important}}
 </style>
 </head>
@@ -131,10 +132,9 @@ img{max-width:100%}
 <div style="max-width: 1200px; margin: 0 auto; padding: 112px 32px">
 <p style="margin: 0 0 12px; font-size: 13px; letter-spacing: 0.3em; color: #E8A39C; font-weight: 700">WORKS</p>
 <h2 style="margin: 0 0 56px; font-family: 'Shippori Mincho B1', serif; font-weight: 800; font-size: 38px">作品</h2>
-<div class="g3" style="display: grid; gap: 16px">
-<img src="images/work01.jpg" alt="ランタン形タイルを貼り、杉の持ち手をつけた作品" width="870" height="1883" loading="lazy" style="width: 100%; height: auto; display: block">
-<img src="images/work02.jpg" alt="ランタン形タイルの作品を正面から。杉の枠の中に芯が見える" width="870" height="1883" loading="lazy" style="width: 100%; height: auto; display: block">
-<img src="images/work03.jpg" alt="杉の持ち手を立てたランタン形タイルの作品" width="870" height="1883" loading="lazy" style="width: 100%; height: auto; display: block">
+<div class="duo" style="display: flex; gap: 16px">
+<div style="flex: 1.3333 1 0; min-width: 0"><img src="images/work01.jpg" alt="ランタン形タイルを貼ったローラーのケースを上から" width="1400" height="1050" loading="lazy" style="width: 100%; height: auto; display: block"></div>
+<div style="flex: 0.7500 1 0; min-width: 0"><img src="images/work02.jpg" alt="杉の持ち手を立てたローラーのケース。杉枠の中にローラーが見える" width="1050" height="1400" loading="lazy" style="width: 100%; height: auto; display: block"></div>
 </div>
 <div class="g2" style="display: grid; gap: 16px; margin-top: 16px">
 <img src="images/work04.jpg" alt="赤・紺・黄の角タイルを貼った蓋つきの丸い小物入れ" width="1080" height="1080" loading="lazy" style="width: 100%; height: auto; display: block">
